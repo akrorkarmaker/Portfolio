@@ -327,6 +327,11 @@ footer{text-align:center;color:var(--sub);font-size:14px;padding:50px 20px 40px}
   body.printing-cv .cv-scroll{overflow:visible!important;padding:0!important;background:#fff!important}
   body.printing-cv .cv-paper{box-shadow:none!important;max-width:none!important;width:100%!important}
 }
+
+/* Text copy protection (form fields stay selectable so the contact form works) */
+body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;-moz-user-select:text;user-select:text;-webkit-touch-callout:default}
+img{-webkit-user-drag:none}
 </style>
 </head>
 <body>
@@ -1025,6 +1030,18 @@ const WORKS = [
       setBusy(false);
       printFallback();
     });
+  });
+})();
+</script>
+<script>
+// ================== COPY PROTECTION ==================
+(function(){
+  function isField(t){ return t && t.closest && t.closest('input,textarea'); }
+  ['copy','cut','contextmenu','dragstart','selectstart'].forEach(function(ev){
+    document.addEventListener(ev, function(e){ if(!isField(e.target)) e.preventDefault(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if((e.ctrlKey||e.metaKey) && /^[acxu]$/i.test(e.key) && !isField(e.target)) e.preventDefault();
   });
 })();
 </script>
