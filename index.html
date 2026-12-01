@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Akror Karmaker — Visual Artist &amp; VFX</title>
@@ -689,11 +689,11 @@ const PHOTO = "https://raw.githubusercontent.com/akrorkarmaker/Portfolio/main/Pr
 const REEL = "https://www.youtube.com/embed/k8p6tXuIl_o?si=uqiO3eGlZNt3Kzde";
 
 const WORKS = [
+  {u:"https://youtube.com/shorts/lydTXf8n39k?si=P866SLP7exFjPkbo"}, 
   {u:"https://youtube.com/shorts/6KXTZCHEnU0?si=oDwrA42sd7xggZBz"}, 
   {u:"https://youtube.com/shorts/BmUnO6qUt6k?si=mHkqPPHEfhIo3aIJ"}, 
   {u:"https://youtube.com/shorts/3ojXZqxuuAo?si=gUQIr7ZRK3hrizFH"}, 
   {u:"https://youtube.com/shorts/3e5YDGUn8OQ?si=N7jlZo_PIB7BgccA"},
-  {u:"https://youtube.com/shorts/lydTXf8n39k?si=P866SLP7exFjPkbo"}, 
   {u:"https://youtube.com/shorts/t9K5bFWMYfw?si=RATijxh2yjvjd0aj"},
   {u:"https://www.youtube.com/embed/jmNWDazc5p8", horizontal: true} 
 ];
@@ -885,7 +885,7 @@ const WORKS = [
         : '<div style="width:100%;height:100%;background:linear-gradient(160deg,#1877F2,#0a2563);display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 24 24" style="width:48px;height:48px;fill:rgba(255,255,255,0.8);"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div>';
         
       d.innerHTML = thumbHtml +
-        (workIndex < 3 ? '<span class="latest-badge">LATEST</span>' : '')+
+        (workIndex < 2 ? '<span class="latest-badge">LATEST</span>' : '')+
         '<div class="pl"><i><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></i></div>'+
         (t ? '<b>'+t+'</b>' : '');
         
